@@ -2,7 +2,7 @@ Welcome to the Palygronud wiki!
 
 #Here is the To-do List
 1. latest Angular UI(Framwork) & just angular material component
-2. Optimize mongodb schema(device)
+2. Optimize mongodb schema(inventory, devices...)
 3. Spring boot as the webserver Framework
 4. Runbook based on Stepper and Yaml(similar to ansible playbook)
 5. Java(Go) conf-diff(scaled)
